@@ -31,6 +31,7 @@ const Navbar = () => {
           <NavItem to="/#howitworks">How it works</NavItem>
           <NavItem to="/#features">Features</NavItem>
           <NavItem to="/#faq">FAQ</NavItem>
+          <NavItem to="/support">Support</NavItem>
 
           <Button
             asChild
@@ -64,6 +65,9 @@ const Navbar = () => {
             </NavItem>
             <NavItem to="/#faq" onClick={() => setIsOpen(false)}>
               FAQ
+            </NavItem>
+            <NavItem to="/support" onClick={() => setIsOpen(false)}>
+              Support
             </NavItem>
 
             <Button

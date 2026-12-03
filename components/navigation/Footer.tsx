@@ -41,7 +41,10 @@ const Footer = () => {
         </div>
       </div>
       <div className="flex flex-col justify-between gap-6 px-8 py-12 md:flex-row md:items-center">
-        <div className="flex gap-8">
+        <div className="flex flex-wrap gap-8">
+          <Link href="/support" className="font-graphik text-base font-medium text-gray-500 underline md:text-xl">
+            Support
+          </Link>
           <Link href="/privacy-policy" className="font-graphik text-base font-medium text-gray-500 underline md:text-xl">
             Privacy Policy
           </Link>
